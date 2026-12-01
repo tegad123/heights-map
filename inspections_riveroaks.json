@@ -178,8 +178,8 @@
   },
   "25083752": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "3030 Ella Lee Ln, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -452,8 +452,8 @@
   },
   "26038084": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "2433 Inwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1450,8 +1450,8 @@
   },
   "25058597": {
     "status": "Partial",
-    "updated": "2026-11-19",
-    "scraped_at": "2026-11-19",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "2260 Pine Valley Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3491,8 +3491,8 @@
   },
   "25077925": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "1817 Sharp Place, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3547,7 +3547,7 @@
       {
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "result": "Pending",
         "raw": "Inspection Requested",
         "inspector": ""
@@ -3555,9 +3555,9 @@
       {
         "type": "WINDSTORM",
         "permit_type": "Building Pmt",
-        "date": "2026-11-19",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -4812,8 +4812,8 @@
   },
   "25080058": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "3438 Chevy Chase Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4877,8 +4877,8 @@
   },
   "26001641": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "3729 Del Monte Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -6245,8 +6245,8 @@
   },
   "26076839": {
     "status": "None",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-11-30",
+    "scraped_at": "2026-11-30",
     "address": "3382 Del Monte Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": []
