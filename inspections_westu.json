@@ -138,8 +138,8 @@
   },
   "25037686": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1807 BOLSOVER ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -243,8 +243,8 @@
   },
   "25117126": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2426 QUENBY ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -254,6 +254,14 @@
         "date": "2026-11-06",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TCI",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-02",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -300,8 +308,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-11-30",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -324,8 +332,8 @@
         "type": "INSULATION",
         "permit_type": "Building Pmt",
         "date": "2026-11-30",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -420,8 +428,8 @@
   },
   "25083081": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2357 BOLSOVER ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -509,6 +517,14 @@
         "type": "Piers PM",
         "permit_type": "Building Pmt",
         "date": "2026-01-29",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "INSULATION",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-04",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -718,8 +734,8 @@
   },
   "25053572": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3753 DRAKE ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -855,8 +871,8 @@
   },
   "26042600": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2341 WROXTON RD 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -992,8 +1008,8 @@
   },
   "26033181": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2336 Dunstan Rd, Houston, TX 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1426,8 +1442,8 @@
   },
   "25037688": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1811 BOLSOVER ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1531,8 +1547,8 @@
   },
   "25117127": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2424 QUENBY ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1542,6 +1558,14 @@
         "date": "2026-11-06",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TCI",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-02",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -1588,8 +1612,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-11-30",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -1612,8 +1636,8 @@
         "type": "INSULATION",
         "permit_type": "Building Pmt",
         "date": "2026-11-30",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -1997,8 +2021,8 @@
   },
   "25106029": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2334 DUNSTAN RD 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2134,8 +2158,8 @@
   },
   "26031875": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2337 WROXTON RD 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2215,16 +2239,16 @@
         "type": "LATH",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-09-25",
+        "date": "2026-12-04",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -2279,11 +2303,19 @@
   },
   "26017678": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5335 MANDELL ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "ROUGH",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
@@ -2368,8 +2400,8 @@
   },
   "26033243": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3711 Purdue St, Houston, TX 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2778,8 +2810,8 @@
   },
   "25078146": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5329 DORA ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3589,8 +3621,8 @@
   },
   "25076059": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2410 QUENBY ST 77005",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -3982,8 +4014,8 @@
   },
   "26038687": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2405 NOTTINGHAM ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4119,8 +4151,8 @@
   },
   "26027179": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3771 PURDUE ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4272,8 +4304,8 @@
   },
   "25037683": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1803 BOLSOVER ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4377,8 +4409,8 @@
   },
   "25082414": {
     "status": "Partial",
-    "updated": "2026-11-26",
-    "scraped_at": "2026-11-26",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2428 NOTTINGHAM ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4602,8 +4634,8 @@
   },
   "25076577": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3802 WESTERMAN ST 77005",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -5148,8 +5180,8 @@
   },
   "25076060": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2412 QUENBY ST 77005",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -5517,8 +5549,8 @@
   },
   "26019294": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2328 QUENBY ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5742,8 +5774,8 @@
   },
   "26030757": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3743 WESTERMAN ST 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5879,17 +5911,25 @@
   },
   "26081845": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3727 Westerman St, Houston, TX 77005",
     "final_project_inspection_outstanding": true,
     "inspections": [
       {
+        "type": "Piers AM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       }
     ]

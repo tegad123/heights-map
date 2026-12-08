@@ -443,8 +443,8 @@
   },
   "26010787": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "314 W 21st St, Houston, Tx 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -724,11 +724,19 @@
   },
   "26014140": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "618 Wendel St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "ELECT FINAL",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-11-23",
+        "result": "Pending",
+        "raw": "Canceled/Revoked",
+        "inspector": ""
+      },
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
@@ -925,8 +933,8 @@
   },
   "25116392": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "614 E 26th St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1158,8 +1166,8 @@
   },
   "25077358": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "603 E 23rd St, Houston, Tx 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -1768,8 +1776,8 @@
   },
   "26017805": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1011 Grovewood Ln, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1841,6 +1849,14 @@
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
         "date": "2026-08-27",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Brick Tie",
+        "permit_type": "Building Pmt",
+        "date": "2026-11-23",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -1960,9 +1976,9 @@
     ]
   },
   "26001769": {
-    "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "status": "Pending",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "920 E 25th St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2079,6 +2095,14 @@
         "inspector": ""
       },
       {
+        "type": "Struct Final",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "Ele Grnd Insp",
         "permit_type": "Building Pmt",
         "date": "2026-03-05",
@@ -2113,17 +2137,17 @@
       {
         "type": "1031-FDN PM",
         "permit_type": "Building Pmt",
-        "date": "2026-03-05",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-06-02",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -2175,11 +2199,35 @@
         "inspector": ""
       },
       {
+        "type": "15 Final",
+        "permit_type": "Sidewalk,DW,PV",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-02-27",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "FINAL",
+        "permit_type": "GRADING , FILL",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
+        "type": "TREE/SHRUB FNL",
+        "permit_type": "LAND-TREE/SHRB",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -2218,8 +2266,8 @@
   },
   "22021528": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "820 Waverly St A, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2331,8 +2379,8 @@
   },
   "24067232": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "312 W 9th St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2845,8 +2893,8 @@
   },
   "25074031": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "710 Waverly St C, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -2983,8 +3031,8 @@
   },
   "22125289": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1116 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3064,8 +3112,8 @@
   },
   "24007883": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1006 Golden Nectar (Pvt) Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -3634,8 +3682,8 @@
   },
   "25011840": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3779,8 +3827,8 @@
   },
   "24117058": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "6118 Abington Way, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4334,8 +4382,8 @@
   },
   "26007607": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1026 Lamelia (Pvt) Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5033,8 +5081,8 @@
   },
   "25049384": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1306 W 24th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5068,6 +5116,14 @@
         "date": "2026-09-15",
         "result": "Passed",
         "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "SHOWER PAN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -5194,8 +5250,8 @@
   },
   "25053862": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1343 Nashua St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -5443,8 +5499,8 @@
   },
   "25120727": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2452 Nicholson St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5499,7 +5555,7 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -5515,9 +5571,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-03",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -5781,8 +5837,8 @@
   },
   "25118994": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "822 Nashua St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5800,6 +5856,14 @@
         "date": "2026-06-10",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -5864,6 +5928,14 @@
         "date": "2026-07-22",
         "result": "Passed",
         "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "COVER",
+        "permit_type": "DECOR APPLANCE",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -7153,11 +7225,11 @@
     ]
   },
   "26010786": {
-    "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "status": "Passed",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "318 W 21st St, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -7250,15 +7322,23 @@
       {
         "type": "1031-FDN AM",
         "permit_type": "Building Pmt",
-        "date": "2026-04-17",
+        "date": "2026-11-30",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
         "date": "2026-07-15",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Struct Final",
+        "permit_type": "Building Pmt",
+        "date": "2026-11-30",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -7282,17 +7362,17 @@
       {
         "type": "1031-FDN PM",
         "permit_type": "Building Pmt",
-        "date": "2026-04-16",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-07-15",
+        "date": "2026-11-30",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -7344,6 +7424,14 @@
         "inspector": ""
       },
       {
+        "type": "CC FINAL",
+        "permit_type": "CRT/COMPLIANCE",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-04-06",
@@ -7352,9 +7440,33 @@
         "inspector": ""
       },
       {
+        "type": "FINAL",
+        "permit_type": "GRADING , FILL",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TREE/SHRUB FNL",
+        "permit_type": "LAND-TREE/SHRB",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "STORM SEWER",
         "permit_type": "*P1*ADD-PL-PMT",
         "date": "2026-10-20",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "P1 FINAL",
+        "permit_type": "*P1*ADD-PL-PMT",
+        "date": "2026-12-01",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -7379,8 +7491,8 @@
   },
   "25097930": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "6430 Lindyann Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -7529,6 +7641,14 @@
         "inspector": ""
       },
       {
+        "type": "SFR Kitchen",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "Driveway AM",
         "permit_type": "Sidewalk,DW,PV",
         "date": "2026-10-16",
@@ -7561,6 +7681,22 @@
         "inspector": ""
       },
       {
+        "type": "SITE VISIT",
+        "permit_type": "OUTDOOR KITCHEN",
+        "date": "2026-11-25",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "FINAL",
+        "permit_type": "OUTDOOR KITCHEN",
+        "date": "2026-11-25",
+        "result": "Pending",
+        "raw": "Canceled/Revoked",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-02-20",
@@ -7579,25 +7715,25 @@
       {
         "type": "TEMP GAS FINAL",
         "permit_type": "*PG*TEMP GAS",
-        "date": "2026-10-29",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "ADMIN.FINAL",
         "permit_type": "*PG*TEMP GAS",
-        "date": "2026-10-15",
+        "date": "2026-12-02",
         "result": "Failed",
-        "raw": "Correction Necessary",
+        "raw": "Admin. Correction",
         "inspector": ""
       }
     ]
   },
   "25107135": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "814 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -8310,8 +8446,8 @@
   },
   "25103370": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1324 Lawrence St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -8775,8 +8911,8 @@
   },
   "25082828": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1826 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -9891,8 +10027,8 @@
   },
   "25097288": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1434 Herkimer St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -9948,8 +10084,8 @@
   },
   "26024075": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1220 Prince St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -10037,6 +10173,14 @@
         "type": "COVER",
         "permit_type": "HVAC Permit",
         "date": "2026-11-06",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "GRILLE SEAL",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-04",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -10342,8 +10486,8 @@
   },
   "24111379": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2811 Ave, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -10655,8 +10799,8 @@
   },
   "25038428": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1126 E 7th 1/2 St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -11971,17 +12115,17 @@
   },
   "25065656": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1910 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
       {
         "type": "ROUGH",
         "permit_type": "Electrical Pmt",
-        "date": "2026-11-25",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -12049,9 +12193,17 @@
         "inspector": ""
       },
       {
+        "type": "COVER",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-04",
+        "result": "Failed",
+        "raw": "Correction Necessary",
+        "inspector": ""
+      },
+      {
         "type": "Duct Seal",
         "permit_type": "HVAC Permit",
-        "date": "2026-11-12",
+        "date": "2026-12-04",
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
@@ -12966,8 +13118,8 @@
   },
   "26002652": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "702 Euclid St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -13030,9 +13182,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -13087,8 +13239,8 @@
   },
   "25119945": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "409 Walton St A, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -13368,8 +13520,8 @@
   },
   "25050913": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1316 Heslep St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -14724,8 +14876,8 @@
   },
   "26025618": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "934 Algregg St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -14748,7 +14900,7 @@
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-05-28",
+        "date": "2026-12-07",
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
@@ -14958,8 +15110,8 @@
   },
   "25114941": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "627 Mazal (Pvt) Ln, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15102,9 +15254,9 @@
       {
         "type": "ADD EL FINAL 1",
         "permit_type": "E1-ADDL-ELECT",
-        "date": "2026-11-12",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -15119,8 +15271,8 @@
   },
   "26007533": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "806 Peddie St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15208,8 +15360,8 @@
   },
   "26050843": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "906 W 20th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15241,8 +15393,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -15273,8 +15425,8 @@
   },
   "26051258": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "845 W 23rd St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15378,16 +15530,16 @@
   },
   "26016015": {
     "status": "None",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1225 Ashland St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "26012768": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd E, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15405,6 +15557,14 @@
         "date": "2026-09-23",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -15451,8 +15611,8 @@
   },
   "26012772": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd A, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15492,8 +15652,8 @@
   },
   "26064937": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1019 E 7th St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15522,11 +15682,27 @@
         "inspector": ""
       },
       {
+        "type": "Fire Wall",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "Nail Pattern",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "WINDSTORM",
         "permit_type": "Building Pmt",
-        "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -16135,8 +16311,8 @@
   },
   "25112613": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "731 E 8th 1/2 St, Houston, Tx 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -16577,8 +16753,8 @@
   },
   "25103369": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1326 Lawrence St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -17050,8 +17226,8 @@
   },
   "25105558": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "407 E 27th St, Houston, Tx 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -18317,8 +18493,8 @@
   },
   "26031780": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1219 Bay Oaks Rd, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -18494,8 +18670,8 @@
   },
   "26018707": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "410 Merrill St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -18513,6 +18689,14 @@
         "date": "2026-11-05",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ELECT FINAL",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -18668,6 +18852,14 @@
         "inspector": ""
       },
       {
+        "type": "DECOR AD FINAL",
+        "permit_type": "DECOR APPLANCE",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-05-05",
@@ -18702,9 +18894,9 @@
       {
         "type": "P2 FINAL",
         "permit_type": "*P2*ADD-PL-PMT",
-        "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-11-25",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -18727,8 +18919,8 @@
   },
   "22021530": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "820 Waverly St B, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -18848,8 +19040,8 @@
   },
   "25021549": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "408 Columbia St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19008,9 +19200,9 @@
       {
         "type": "Sidewalk AM",
         "permit_type": "Sidewalk,DW,PV",
-        "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -19442,8 +19634,8 @@
   },
   "25074212": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "710 Waverly St B, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -19499,8 +19691,8 @@
   },
   "22125286": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1110 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19580,8 +19772,8 @@
   },
   "22125290": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1118 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19661,8 +19853,8 @@
   },
   "25011842": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St D, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -20127,8 +20319,8 @@
   },
   "25031314": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "308 E 28th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -21291,8 +21483,8 @@
   },
   "26011945": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "6111 Hurst St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -21741,8 +21933,8 @@
   },
   "25049381": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1306 W 24th St E, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -21790,8 +21982,8 @@
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -21806,8 +21998,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -21829,7 +22021,7 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-11-09",
+        "date": "2026-11-30",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -21902,8 +22094,8 @@
   },
   "25049385": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1306 W 24th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -21974,9 +22166,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -22071,8 +22263,8 @@
   },
   "25120724": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2464 Nicholson St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -22127,7 +22319,7 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -22143,9 +22335,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-03",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -23099,8 +23291,8 @@
   },
   "25045802": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "723 W 21st St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -23957,9 +24149,9 @@
     ]
   },
   "26009079": {
-    "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "status": "Pending",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1320 Alexander St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -24174,9 +24366,9 @@
       {
         "type": "15 Final",
         "permit_type": "Sidewalk,DW,PV",
-        "date": "2026-10-23",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-03",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -24223,8 +24415,8 @@
   },
   "25071971": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "112 E 27th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -24624,10 +24816,10 @@
   },
   "25097981": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "609 W 27th St, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -24897,8 +25089,8 @@
   },
   "25107136": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "816 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -25363,8 +25555,8 @@
   },
   "25103371": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1322 Lawrence St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -25644,11 +25836,19 @@
   },
   "25082829": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1828 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "ROUGH",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-02",
+        "result": "Failed",
+        "raw": "Correction Necessary",
+        "inspector": ""
+      },
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
@@ -27484,8 +27684,8 @@
   },
   "24116013": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1303 Cordell St B, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -27749,8 +27949,8 @@
   },
   "25088874": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1008 E 28th St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -27878,10 +28078,10 @@
   },
   "26013222": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1122 E 26th St, Houston, TX 77009",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -28092,6 +28292,14 @@
         "inspector": ""
       },
       {
+        "type": "CC FINAL",
+        "permit_type": "CRT/COMPLIANCE",
+        "date": "2026-12-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "FINAL",
         "permit_type": "GRADING , FILL",
         "date": "2026-11-30",
@@ -28119,8 +28327,8 @@
   },
   "25065659": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "523 Link Rd, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28187,22 +28395,30 @@
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
+      },
+      {
+        "type": "DUCT SEAL",
+        "permit_type": "A1-ADDL-HVAC",
+        "date": "2026-12-04",
+        "result": "Failed",
+        "raw": "Admin. Correction",
+        "inspector": ""
       }
     ]
   },
   "25065657": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1914 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
       {
         "type": "ROUGH",
         "permit_type": "Electrical Pmt",
-        "date": "2026-11-25",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -28289,8 +28505,8 @@
   },
   "25066216": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1109 E 24th St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -29830,8 +30046,8 @@
   },
   "26011835": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1135 Adele St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -29863,6 +30079,14 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-08-12",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Gas Test",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-01",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -29999,8 +30223,16 @@
         "type": "TEMP GAS INSP",
         "permit_type": "*PG*TEMP GAS",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TEMP GAS FINAL",
+        "permit_type": "*PG*TEMP GAS",
+        "date": "2026-12-01",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       }
     ]
@@ -30409,8 +30641,8 @@
   },
   "26006967": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "728 Euclid St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -30442,6 +30674,14 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-09-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Gas Test",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-07",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -30581,6 +30821,22 @@
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
+      },
+      {
+        "type": "TEMP GAS INSP",
+        "permit_type": "*PG*TEMP GAS",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TEMP GAS FINAL",
+        "permit_type": "*PG*TEMP GAS",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
       }
     ]
   },
@@ -30683,8 +30939,8 @@
   },
   "25114942": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "631 Mazal (Pvt) Ln, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -30828,8 +31084,8 @@
   },
   "26020607": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "710 Le Green St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -30884,9 +31140,9 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -30909,8 +31165,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -30946,6 +31202,14 @@
         "inspector": ""
       },
       {
+        "type": "INSULATION",
+        "permit_type": "Building Pmt",
+        "date": "2026-11-30",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
         "type": "WINDSTORM",
         "permit_type": "Building Pmt",
         "date": "2026-09-22",
@@ -30956,9 +31220,9 @@
       {
         "type": "FDN-WOOD/INSUL",
         "permit_type": "Building Pmt",
-        "date": "2026-08-17",
+        "date": "2026-11-30",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -30973,8 +31237,8 @@
         "type": "COVER",
         "permit_type": "DECOR APPLANCE",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -30989,8 +31253,8 @@
   },
   "26050844": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "906 W 20th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31054,16 +31318,16 @@
   },
   "26049441": {
     "status": "None",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1336 Herkimer St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "26055391": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "839 Allston St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31119,8 +31383,8 @@
   },
   "26012769": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd D, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31141,9 +31405,25 @@
         "inspector": ""
       },
       {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "1031-FDN AM",
         "permit_type": "Building Pmt",
         "date": "2026-10-15",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "Fire Wall",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-02",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -31176,8 +31456,8 @@
   },
   "26014121": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4616 Eli St C, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31217,8 +31497,8 @@
   },
   "26014119": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4616 Eli St A, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31652,8 +31932,8 @@
   },
   "25102311": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "527 W 27th St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -31869,8 +32149,8 @@
   },
   "25087111": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "713 E 26th St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -32150,8 +32430,8 @@
   },
   "23084458": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1140 Waverly St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -32471,8 +32751,8 @@
   },
   "25088149": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1006 E 28th St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -32480,8 +32760,8 @@
         "type": "ROUGH",
         "permit_type": "Electrical Pmt",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -33636,8 +33916,8 @@
   },
   "22107074": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1811 Bonner St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -34070,8 +34350,8 @@
   },
   "25071966": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "625 Oxford St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -34375,8 +34655,8 @@
   },
   "25074213": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "710 Waverly St A, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -34432,8 +34712,8 @@
   },
   "22125287": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1112 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -34513,8 +34793,8 @@
   },
   "23091472": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "745 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -34538,6 +34818,14 @@
         "type": "TCI",
         "permit_type": "Electrical Pmt",
         "date": "2026-11-24",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "SEWER",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-04",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -34610,8 +34898,8 @@
   },
   "25011841": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -35276,8 +35564,8 @@
   },
   "25011839": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -35445,8 +35733,8 @@
   },
   "25011843": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St E, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -35887,8 +36175,8 @@
   },
   "26009059": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "629 E 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -35920,6 +36208,14 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-07-24",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Gas Test",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-04",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -36039,9 +36335,9 @@
       {
         "type": "GRILLE SEAL",
         "permit_type": "HVAC Permit",
-        "date": "2026-11-04",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -36123,15 +36419,31 @@
         "result": "Failed",
         "raw": "Action Required",
         "inspector": ""
+      },
+      {
+        "type": "TEMP GAS INSP",
+        "permit_type": "*PG*TEMP GAS",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TEMP GAS FINAL",
+        "permit_type": "*PG*TEMP GAS",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
       }
     ]
   },
   "26014282": {
-    "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "status": "Passed",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "805 W 22nd St, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -36289,8 +36601,8 @@
         "type": "AC FINAL",
         "permit_type": "HVAC Permit",
         "date": "2026-11-25",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -36313,6 +36625,14 @@
         "type": "15 Final",
         "permit_type": "Sidewalk,DW,PV",
         "date": "2026-10-26",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "CC FINAL",
+        "permit_type": "CRT/COMPLIANCE",
+        "date": "2026-11-25",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -36369,8 +36689,8 @@
   },
   "25071976": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "611 E 25th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -36618,8 +36938,8 @@
   },
   "25049382": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1306 W 24th St D, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -36682,17 +37002,17 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
-        "result": "Pending",
-        "raw": "Re-Inspection Required",
+        "date": "2026-11-25",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -36706,9 +37026,9 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-11-25",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -36956,8 +37276,8 @@
   },
   "25120725": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2462 Nicholson St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -37012,7 +37332,7 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -37028,9 +37348,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-03",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -38835,8 +39155,8 @@
   },
   "26012473": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "918 Dorothy St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -38956,8 +39276,8 @@
   },
   "26012607": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "705 E 13th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -39037,10 +39357,10 @@
   },
   "25097982": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "607 W 27th St, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -39294,8 +39614,8 @@
   },
   "25090800": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "6227 Lindyann Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -39334,7 +39654,7 @@
       {
         "type": "SHOWER PAN",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-11-12",
+        "date": "2026-12-04",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -39428,6 +39748,22 @@
         "inspector": ""
       },
       {
+        "type": "DITCH COVER",
+        "permit_type": "E1-ADDL-ELECT",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ADD EL FINAL 1",
+        "permit_type": "E1-ADDL-ELECT",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-04-06",
@@ -39479,8 +39815,8 @@
   },
   "25045807": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "727 W 21st St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -39696,8 +40032,8 @@
   },
   "25082826": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1822 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -39921,8 +40257,8 @@
   },
   "25070463": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "527 W 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -41255,8 +41591,8 @@
   },
   "22030746": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1033 Voight St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -41440,8 +41776,8 @@
   },
   "25042687": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1116 Highland St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -41801,8 +42137,8 @@
   },
   "24116014": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1303 Cordell St A, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -42082,8 +42418,8 @@
   },
   "26009896": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2924 Watson St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -42115,6 +42451,14 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-09-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Gas Test",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-07",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -42282,17 +42626,17 @@
       {
         "type": "TEMP GAS INSP",
         "permit_type": "*PG*TEMP GAS",
-        "date": "2026-11-12",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "TEMP GAS FINAL",
         "permit_type": "*PG*TEMP GAS",
-        "date": "2026-11-12",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -42315,8 +42659,8 @@
   },
   "25069481": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1109 Voight St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -42659,9 +43003,9 @@
     ]
   },
   "25065660": {
-    "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "status": "Partial",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "519 Link Rd, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -42685,8 +43029,8 @@
         "type": "ROUGH IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-10-01",
-        "result": "Pending",
-        "raw": "Permit Currently on Hold",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -42701,8 +43045,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-07-27",
-        "result": "Pending",
-        "raw": "Permit Currently on Hold",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -42717,8 +43061,8 @@
         "type": "1031-FDN PM",
         "permit_type": "Building Pmt",
         "date": "2026-05-12",
-        "result": "Pending",
-        "raw": "Permit Currently on Hold",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -42727,6 +43071,14 @@
         "date": "2026-07-07",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Duct Seal",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-04",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       }
     ]
@@ -44330,9 +44682,9 @@
     ]
   },
   "25093062": {
-    "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "status": "Pending",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "602 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -44539,9 +44891,9 @@
       {
         "type": "FINAL",
         "permit_type": "GRADING , FILL",
-        "date": "2026-11-16",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -44572,8 +44924,8 @@
   },
   "25046809": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2715 Beauchamp St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -44837,8 +45189,8 @@
   },
   "25120411": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "940 Nadine St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -44854,8 +45206,8 @@
   },
   "25117865": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1032 Key St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -44911,8 +45263,8 @@
   },
   "26016486": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1040 Louise St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -44967,17 +45319,17 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-09",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -44986,6 +45338,14 @@
         "date": "2026-09-24",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "INSULATION",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-09",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -45024,8 +45384,8 @@
   },
   "25117199": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "710 E 7th St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45041,6 +45401,14 @@
         "type": "TCI",
         "permit_type": "Electrical Pmt",
         "date": "2026-11-06",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "SEWER",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-11-25",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -45142,6 +45510,22 @@
         "inspector": ""
       },
       {
+        "type": "Driveway AM",
+        "permit_type": "Sidewalk,DW,PV",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
+        "type": "Sidewalk AM",
+        "permit_type": "Sidewalk,DW,PV",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "COVER",
         "permit_type": "DECOR APPLANCE",
         "date": "2026-09-14",
@@ -45177,8 +45561,8 @@
   },
   "26050841": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "906 W 20th St E, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45213,13 +45597,21 @@
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
+      },
+      {
+        "type": "WINDSTORM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
       }
     ]
   },
   "26050845": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "906 W 20th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45251,8 +45643,8 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -45291,8 +45683,8 @@
   },
   "26024502": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "914 W 16th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45334,6 +45726,14 @@
         "date": "2026-09-22",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "FDN-WOOD/INSUL",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -45412,8 +45812,8 @@
   },
   "26036138": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1922 Bonner St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45461,8 +45861,8 @@
   },
   "26012770": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd C, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45502,8 +45902,8 @@
   },
   "26014117": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4612 Eli St B, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -45535,16 +45935,16 @@
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
-        "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-03",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -45921,8 +46321,8 @@
   },
   "26032635": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2047 Columbia St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -46050,8 +46450,8 @@
   },
   "25105488": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "709 Ridge St, Houston, Tx 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -46387,8 +46787,8 @@
   },
   "25067224": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1436 Alexander St, Houston, Tx 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -46652,8 +47052,8 @@
   },
   "25080674": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "711 E 12th St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -47744,8 +48144,8 @@
   },
   "26012829": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "118 Munford St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -48009,8 +48409,8 @@
   },
   "24067231": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "310 W 9th St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -48651,8 +49051,8 @@
   },
   "26010007": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "734 E 7th 1/2 St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -49093,8 +49493,8 @@
   },
   "22125288": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1114 W 17th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -49174,8 +49574,8 @@
   },
   "24016351": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1004 Golden Nectar (Pvt) Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -49960,8 +50360,8 @@
   },
   "25028861": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1520 W 21st St A, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -50249,8 +50649,8 @@
   },
   "25029757": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1623 Blount St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -50538,8 +50938,8 @@
   },
   "25011844": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "915 W 18th St F, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -50876,8 +51276,8 @@
   },
   "26014973": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "807 W 22nd St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -51334,8 +51734,8 @@
   },
   "25116890": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1410 Herkimer St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -51503,8 +51903,8 @@
   },
   "25049383": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1306 W 24th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -51567,9 +51967,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -51591,9 +51991,9 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-11-23",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-11-25",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -51905,8 +52305,8 @@
   },
   "25120726": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2450 Nicholson St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -51961,7 +52361,7 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -51977,9 +52377,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "date": "2026-12-03",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -52830,8 +53230,8 @@
   },
   "26001989": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1118 Worthshire St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -53200,10 +53600,10 @@
   },
   "25071972": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "112 E 27th St B, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -53457,8 +53857,8 @@
   },
   "25067226": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1434 Alexander St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -53722,8 +54122,8 @@
   },
   "25076883": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "116 E 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -53995,8 +54395,8 @@
   },
   "25075097": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "404 E 28th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -54428,8 +54828,8 @@
   },
   "25117489": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "745 E 16th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -54463,6 +54863,14 @@
         "date": "2026-08-07",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Fire Wall",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-07",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -54501,8 +54909,8 @@
   },
   "25082827": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1824 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -54694,8 +55102,8 @@
   },
   "25070464": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "525 W 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -55900,8 +56308,8 @@
   },
   "25042035": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1002 E 6th 1/2 St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -56277,8 +56685,8 @@
   },
   "25020438": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1132 E 6th 1/2 St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -56342,8 +56750,8 @@
   },
   "25077928": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2434 White Oak Dr, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -56454,9 +56862,9 @@
       {
         "type": "2nd EC",
         "permit_type": "SFR New",
-        "date": "2026-09-21",
+        "date": "2026-12-03",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -56752,8 +57160,8 @@
   },
   "25065655": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1906 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -56827,6 +57235,22 @@
         "date": "2026-07-31",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "COVER",
+        "permit_type": "A1-ADDL-HVAC",
+        "date": "2026-12-04",
+        "result": "Failed",
+        "raw": "Correction Necessary",
+        "inspector": ""
+      },
+      {
+        "type": "DUCT SEAL",
+        "permit_type": "A1-ADDL-HVAC",
+        "date": "2026-12-04",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       }
     ]
@@ -57612,8 +58036,8 @@
   },
   "25118077": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1314 E 28th St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -57749,8 +58173,8 @@
   },
   "25114943": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "635 Mazal (Pvt) Ln, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -57765,9 +58189,9 @@
       {
         "type": "TCI",
         "permit_type": "Electrical Pmt",
-        "date": "2026-11-25",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -58777,8 +59201,8 @@
   },
   "26025617": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "932 Algregg St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -58801,7 +59225,7 @@
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-05-28",
+        "date": "2026-12-07",
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
@@ -59004,6 +59428,62 @@
         "date": "2026-11-17",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "MH/Pipe Test",
+        "permit_type": "Wastewater",
+        "date": "2026-11-30",
+        "result": "Failed",
+        "raw": "No Action Required",
+        "inspector": ""
+      },
+      {
+        "type": "Lab Reports",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Failed",
+        "raw": "No Action Required",
+        "inspector": ""
+      },
+      {
+        "type": "Mandrel Test",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Failed",
+        "raw": "No Action Required",
+        "inspector": ""
+      },
+      {
+        "type": "Punch List",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "WW Final",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Restoration",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Mylar",
+        "permit_type": "Wastewater",
+        "date": "2026-12-01",
+        "result": "Failed",
+        "raw": "No Action Required",
         "inspector": ""
       }
     ]
@@ -59283,8 +59763,8 @@
   },
   "26027027": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "832 E 27th St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -59428,8 +59908,8 @@
   },
   "26049088": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "835 Lawrence St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -59469,8 +59949,8 @@
         "type": "Gas Test",
         "permit_type": "Plumbing Pmt",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -59613,24 +60093,24 @@
         "type": "TEMP GAS INSP",
         "permit_type": "*PG*TEMP GAS",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "TEMP GAS FINAL",
         "permit_type": "*PG*TEMP GAS",
         "date": "2026-11-24",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       }
     ]
   },
   "26050842": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "906 W 20th St F, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -59669,17 +60149,17 @@
       {
         "type": "WINDSTORM",
         "permit_type": "Building Pmt",
-        "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       }
     ]
   },
   "26051253": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "845 W 23rd St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -59975,8 +60455,8 @@
   },
   "26021733": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "214 Sylvester Rd, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -60013,6 +60493,14 @@
         "inspector": ""
       },
       {
+        "type": "WINDSTORM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-11-24",
@@ -60024,11 +60512,19 @@
   },
   "26012767": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd F, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "ROUGH",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
@@ -60049,8 +60545,8 @@
         "type": "ROUGH IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -60092,13 +60588,21 @@
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
+      },
+      {
+        "type": "COVER",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
       }
     ]
   },
   "26012771": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd B, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -60138,8 +60642,8 @@
   },
   "26065012": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2311 Roy Cir, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -60165,6 +60669,14 @@
         "date": "2026-09-28",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Nail Pattern",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-02",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -60235,8 +60747,8 @@
   },
   "25084912": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "320 E 18th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -60389,8 +60901,8 @@
   },
   "24053698": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4327 Center St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -60630,8 +61142,8 @@
   },
   "24053699": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4325 Center St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -60863,8 +61375,8 @@
   },
   "24053700": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4323 Center St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -61096,8 +61608,8 @@
   },
   "24047987": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4105 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -61321,8 +61833,8 @@
   },
   "24047988": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4107 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -61546,8 +62058,8 @@
   },
   "24047986": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4103 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -62028,8 +62540,8 @@
   },
   "24049010": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1520 Winter St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -62277,8 +62789,8 @@
   },
   "25033773": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "706 E 7th St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -62630,8 +63142,8 @@
   },
   "24100465": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "818 Lawrence St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -63135,8 +63647,8 @@
   },
   "25021359": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "406 Columbia St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -63416,8 +63928,8 @@
   },
   "24124941": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5111 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -63465,8 +63977,8 @@
   },
   "24124942": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5113 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -64661,8 +65173,8 @@
   },
   "24124940": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5109 Allen St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -65208,8 +65720,8 @@
   },
   "24115206": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1610 Johnson St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -66381,8 +66893,8 @@
   },
   "26010466": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5114 Eigel St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -66406,8 +66918,8 @@
   },
   "25048881": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1308 Edwards St B, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -66847,8 +67359,8 @@
   },
   "25048882": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1308 Edwards St A, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -67112,8 +67624,8 @@
   },
   "26014118": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4612 Eli St C, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -67152,7 +67664,7 @@
       {
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
+        "date": "2026-12-03",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -67177,8 +67689,8 @@
   },
   "26014120": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4616 Eli St B, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -67218,8 +67730,8 @@
   },
   "26014116": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "4612 Eli St A, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -67259,8 +67771,8 @@
   },
   "25099765": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5016 Schuler St, Houston, TX 77007",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -67805,8 +68317,8 @@
   },
   "26048120": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "5212 Kansas St, Houston, TX 77007",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -68023,8 +68535,8 @@
   },
   "24052768": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2008 W 14th 1/2 St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -68328,8 +68840,8 @@
   },
   "24072768": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1023 Grovewood Ln, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -68689,8 +69201,8 @@
   },
   "24015638": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1030 W 24th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -70079,8 +70591,8 @@
   },
   "24068790": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1443 W 25th St H, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -70360,8 +70872,8 @@
   },
   "24068783": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1443 W 25th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -70625,8 +71137,8 @@
   },
   "24068784": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1443 W 25th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -70890,8 +71402,8 @@
   },
   "24068785": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1443 W 25th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -71083,8 +71595,8 @@
   },
   "24068786": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1443 W 25th St D, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -71268,8 +71780,8 @@
   },
   "24047451": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1122 W 17th St D, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -71573,8 +72085,8 @@
   },
   "24047452": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1122 W 17th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -71894,8 +72406,8 @@
   },
   "24047453": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1122 W 17th St B, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -72199,8 +72711,8 @@
   },
   "24047454": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1122 W 17th St A, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -75963,8 +76475,8 @@
   },
   "24081995": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1032 W 17th St C, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -76020,10 +76532,10 @@
   },
   "24081996": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1032 W 17th St B, Houston, TX 77008",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "Precon",
@@ -77152,8 +77664,8 @@
   },
   "25032007": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "310 E 28th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -77433,8 +77945,8 @@
   },
   "24100591": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "614 Algregg St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -77714,8 +78226,8 @@
   },
   "25015508": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1039 Alexander St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -78067,8 +78579,8 @@
   },
   "24097524": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "323 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -78588,8 +79100,8 @@
   },
   "25018666": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "243 W 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -78877,8 +79389,8 @@
   },
   "25015277": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "302 W 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -79150,8 +79662,8 @@
   },
   "25010616": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "501 E 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -79463,8 +79975,8 @@
   },
   "25010151": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "213 E 23rd St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -79776,8 +80288,8 @@
   },
   "24110235": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "608 E 26th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -80081,8 +80593,8 @@
   },
   "24117967": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1011 Worthshire St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -80338,8 +80850,8 @@
   },
   "24094765": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1507 W 23rd St E, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -80996,8 +81508,8 @@
   },
   "25040625": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1516 Dorothy St B, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -84384,8 +84896,8 @@
   },
   "24085625": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1237 Waverly St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -84697,8 +85209,8 @@
   },
   "24120123": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "222 E 27th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -86382,8 +86894,8 @@
   },
   "24106614": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1405 W 21st St A, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -86928,8 +87440,8 @@
   },
   "24106616": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1403 W 21st St C, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -87201,8 +87713,8 @@
   },
   "24106617": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1403 W 21st St B, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -87466,8 +87978,8 @@
   },
   "24106618": {
     "status": "Pending",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1403 W 21st St A, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -90587,8 +91099,8 @@
   },
   "24092045": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1438 Dian St B, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -91157,8 +91669,8 @@
   },
   "24124851": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "832 W 19th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -91430,8 +91942,8 @@
   },
   "24124852": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "834 W 19th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -91687,8 +92199,8 @@
   },
   "25001059": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "326 W 27th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -91928,8 +92440,8 @@
   },
   "25001060": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "324 W 27th St, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -94154,8 +94666,8 @@
   },
   "24049108": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1807 Palmetto Landing Dr, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -95599,8 +96111,8 @@
   },
   "25039338": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1132 Adele St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -96289,8 +96801,8 @@
   },
   "25039339": {
     "status": "Passed",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1134 Adele St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -96554,16 +97066,16 @@
   },
   "24124794": {
     "status": "None",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "707 Teetshorn St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "24097045": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "121 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -98626,8 +99138,8 @@
   },
   "24079061": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2926 Michaux St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -98835,8 +99347,8 @@
   },
   "24079062": {
     "status": "Partial",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2924 Michaux St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -99036,8 +99548,8 @@
   },
   "24079063": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2920 Michaux St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -99237,10 +99749,10 @@
   },
   "24079064": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2918 Michaux St, Houston, TX 77009",
-    "final_project_inspection_outstanding": true,
+    "final_project_inspection_outstanding": false,
     "inspections": [
       {
         "type": "DITCH COVER",
@@ -99454,8 +99966,8 @@
   },
   "24079065": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2916 Michaux St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -99695,8 +100207,8 @@
   },
   "24079066": {
     "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2914 Michaux St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -101837,8 +102349,8 @@
   },
   "25001899": {
     "status": "Partial",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1110 Jerome St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -101926,8 +102438,8 @@
   },
   "25021407": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "829 E 25th St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -102135,8 +102647,8 @@
   },
   "25021408": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "827 E 25th St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -102641,8 +103153,8 @@
   },
   "24120301": {
     "status": "Pending",
-    "updated": "2026-11-18",
-    "scraped_at": "2026-11-18",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1040 Voight St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -102994,8 +103506,8 @@
   },
   "24120302": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1042 Voight St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -103283,8 +103795,8 @@
   },
   "25006835": {
     "status": "Passed",
-    "updated": "2026-11-23",
-    "scraped_at": "2026-11-23",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1001 E 27th St, Houston, TX 77009",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -105059,8 +105571,8 @@
   },
   "26012766": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "606 Link Rd G, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105107,9 +105619,9 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-11-30",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -105134,6 +105646,14 @@
         "date": "2026-10-15",
         "result": "Passed",
         "raw": "Partial Approval",
+        "inspector": ""
+      },
+      {
+        "type": "INSULATION",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -105164,8 +105684,8 @@
   },
   "25046233": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "615 Skyland Terrace Way, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105317,8 +105837,8 @@
   },
   "25046239": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "611 Skyland Terrace Way, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105470,8 +105990,8 @@
   },
   "25046241": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "607 Skyland Terrace Way, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105631,8 +106151,8 @@
   },
   "26065104": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "217 Teetshorn St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105680,8 +106200,8 @@
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -105712,8 +106232,8 @@
   },
   "26072874": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1112 Omar St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105761,8 +106281,8 @@
   },
   "26080498": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "908 Northwood St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105793,9 +106313,9 @@
     ]
   },
   "26041279": {
-    "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "status": "Partial",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2224 Arlington St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105803,16 +106323,16 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "GROUND IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -105822,13 +106342,37 @@
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
+      },
+      {
+        "type": "SEWER",
+        "permit_type": "*P1*ADD-PL-PMT",
+        "date": "2026-12-02",
+        "result": "Failed",
+        "raw": "Admin. Correction",
+        "inspector": ""
+      },
+      {
+        "type": "GROUND IN",
+        "permit_type": "*P1*ADD-PL-PMT",
+        "date": "2026-12-02",
+        "result": "Failed",
+        "raw": "Admin. Correction",
+        "inspector": ""
+      },
+      {
+        "type": "P1 FINAL",
+        "permit_type": "*P1*ADD-PL-PMT",
+        "date": "2026-12-02",
+        "result": "Pending",
+        "raw": "Canceled/Revoked",
+        "inspector": ""
       }
     ]
   },
   "26063866": {
     "status": "Passed",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "731 Wilken St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105843,9 +106387,9 @@
     ]
   },
   "26080898": {
-    "status": "Pending",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "status": "Partial",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "340 W 27th St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -105853,16 +106397,32 @@
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "GROUND IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Ele Grnd Insp",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "1031-FDN PM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-04",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -105872,13 +106432,21 @@
         "result": "Pending",
         "raw": "Code Not Translated 'V'",
         "inspector": ""
+      },
+      {
+        "type": "SAWPOLE FINAL",
+        "permit_type": "ES-SAWPOLE PT",
+        "date": "2026-12-03",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
       }
     ]
   },
   "26079077": {
     "status": "None",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1201 Walton St, Houston, TX 77009",
     "final_project_inspection_outstanding": true,
     "inspections": []

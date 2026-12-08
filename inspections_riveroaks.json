@@ -1,8 +1,8 @@
 {
   "25041469": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2235 Brentwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -178,8 +178,8 @@
   },
   "25083752": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3030 Ella Lee Ln, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -452,8 +452,8 @@
   },
   "26038084": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2433 Inwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1450,8 +1450,8 @@
   },
   "25058597": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2260 Pine Valley Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1531,8 +1531,8 @@
   },
   "25088034": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3713 Chevy Chase Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3507,8 +3507,8 @@
   },
   "25077925": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "1817 Sharp Place, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3564,8 +3564,8 @@
         "type": "Nail Pattern",
         "permit_type": "Building Pmt",
         "date": "2026-12-01",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -3588,8 +3588,8 @@
   },
   "25098554": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3482 Inwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3621,8 +3621,8 @@
   },
   "26016023": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "2121 Inwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4836,8 +4836,8 @@
   },
   "25080058": {
     "status": "Partial",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3438 Chevy Chase Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4901,11 +4901,19 @@
   },
   "26001641": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3729 Del Monte Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "ROUGH",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-08",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
       {
         "type": "EV Level 2",
         "permit_type": "Electrical Pmt",
@@ -4920,6 +4928,14 @@
         "date": "2026-05-06",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-07",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -6269,8 +6285,8 @@
   },
   "26076839": {
     "status": "None",
-    "updated": "2026-12-04",
-    "scraped_at": "2026-12-04",
+    "updated": "2026-12-07",
+    "scraped_at": "2026-12-07",
     "address": "3382 Del Monte Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": []
