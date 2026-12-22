@@ -218,8 +218,8 @@
   },
   "25023737": {
     "status": "Passed",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "3507 Harvest Dance Dr 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -435,8 +435,8 @@
   },
   "25039329": {
     "status": "Pending",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1602 Turnpike Rd, Houston, TX 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -756,8 +756,8 @@
   },
   "25068449": {
     "status": "Pending",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6107 Waltway Dr 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -884,7 +884,7 @@
       {
         "type": "Struct Final",
         "permit_type": "Building Pmt",
-        "date": "2026-10-28",
+        "date": "2026-12-21",
         "result": "Pending",
         "raw": "Permit Currently on Hold",
         "inspector": ""
@@ -1077,8 +1077,8 @@
   },
   "25096486": {
     "status": "Partial",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1018 Grovewood Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1291,6 +1291,14 @@
         "inspector": ""
       },
       {
+        "type": "SITE VISIT",
+        "permit_type": "OUTDOOR KITCHEN",
+        "date": "2026-12-14",
+        "result": "Failed",
+        "raw": "Correction Necessary",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2025-12-12",
@@ -1374,8 +1382,8 @@
   },
   "25104677": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1307 Foxwood Rd 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1431,8 +1439,8 @@
   },
   "26001989": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1118 Worthshire St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1552,8 +1560,8 @@
   },
   "26019598": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1226 Timbergrove Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1890,8 +1898,8 @@
   },
   "25023738": {
     "status": "Pending",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "3502 Huntsford Dr 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -2452,8 +2460,8 @@
   },
   "25069172": {
     "status": "Pending",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2611 Lazybrook Dr 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -2966,8 +2974,8 @@
   },
   "25111624": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1126 Timbergrove Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3033,6 +3041,14 @@
         "date": "2026-09-22",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "PLUMBING FINAL",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-17",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -3215,8 +3231,8 @@
   },
   "26008570": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1834 Crystal Ct 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3376,11 +3392,19 @@
   },
   "26021492": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1723 Tannehill Dr 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "SEWER",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-17",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
       {
         "type": "Gas Test",
         "permit_type": "Plumbing Pmt",
@@ -3746,8 +3770,8 @@
   },
   "25023741": {
     "status": "Passed",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "3516 Harvest Dance Dr 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -3955,8 +3979,8 @@
   },
   "25061909": {
     "status": "Pending",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6607 Cindy Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4059,7 +4083,7 @@
       {
         "type": "Struct Final",
         "permit_type": "Building Pmt",
-        "date": "2026-12-16",
+        "date": "2026-12-22",
         "result": "Pending",
         "raw": "Inspection Requested",
         "inspector": ""
@@ -4099,7 +4123,7 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-12-16",
+        "date": "2026-12-22",
         "result": "Pending",
         "raw": "Inspection Requested",
         "inspector": ""
@@ -4164,8 +4188,8 @@
   },
   "25080169": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2418 Brookmere Dr 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4343,6 +4367,14 @@
         "date": "2026-07-29",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "DECOR AD FINAL",
+        "permit_type": "DECOR APPLANCE",
+        "date": "2026-12-22",
+        "result": "Pending",
+        "raw": "Inspection Requested",
         "inspector": ""
       },
       {
@@ -4702,8 +4734,8 @@
   },
   "25116900": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2606 Droxford Dr 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4775,8 +4807,8 @@
   },
   "26011945": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6111 Hurst St 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -4824,8 +4856,8 @@
   },
   "26031780": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1219 Bay Oaks Rd, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5122,8 +5154,8 @@
   },
   "25023742": {
     "status": "Pending",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "3511 Harvest Dance Dr 77008",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -5339,8 +5371,8 @@
   },
   "25066472": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1510 Glen Oaks St, Houston, Tx 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5515,9 +5547,9 @@
       {
         "type": "15 Final",
         "permit_type": "Sidewalk,DW,PV",
-        "date": "2026-12-04",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-17",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -5643,9 +5675,9 @@
     ]
   },
   "25090800": {
-    "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "status": "Pending",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6227 Lindyann Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5693,8 +5725,8 @@
         "type": "ROUGH IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-10-21",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -5709,8 +5741,8 @@
         "type": "Piers AM",
         "permit_type": "Building Pmt",
         "date": "2026-05-13",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -5757,8 +5789,8 @@
         "type": "INSULATION",
         "permit_type": "Building Pmt",
         "date": "2026-10-28",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -5773,8 +5805,8 @@
         "type": "FDN-WOOD/INSUL",
         "permit_type": "Building Pmt",
         "date": "2026-09-08",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -5829,8 +5861,8 @@
         "type": "Prefill",
         "permit_type": "SFR New",
         "date": "2026-04-09",
-        "result": "Passed",
-        "raw": "Partial Approval",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -5845,16 +5877,16 @@
         "type": "3rd EC",
         "permit_type": "SFR New",
         "date": "2025-10-10",
-        "result": "Failed",
-        "raw": "Action Required",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
         "type": "Site Final",
         "permit_type": "SFR New",
         "date": "2025-10-10",
-        "result": "Failed",
-        "raw": "Action Required",
+        "result": "Pending",
+        "raw": "Permit Currently on Hold",
         "inspector": ""
       },
       {
@@ -6062,8 +6094,8 @@
   },
   "25118994": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "822 Nashua St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -6121,6 +6153,14 @@
         "date": "2026-06-26",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "LATH",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-17",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -6191,8 +6231,8 @@
   },
   "26017805": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1011 Grovewood Ln 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -6325,6 +6365,14 @@
         "inspector": ""
       },
       {
+        "type": "GRILLE SEAL",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-22",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "Driveway AM",
         "permit_type": "Sidewalk,DW,PV",
         "date": "2026-11-12",
@@ -6392,8 +6440,8 @@
   },
   "26063421": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6131 Abington Way, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -6481,8 +6529,8 @@
   },
   "26052064": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6139 Abington Way, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -6578,16 +6626,16 @@
   },
   "26069606": {
     "status": "None",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1822 Tattenhall Dr, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "26072358": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "6127 Hurst St, Houston, TX 77008",
     "final_project_inspection_outstanding": true,
     "inspections": [

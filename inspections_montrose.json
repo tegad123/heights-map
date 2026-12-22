@@ -627,8 +627,8 @@
   },
   "26000466": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1829 MARYLAND ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -740,8 +740,8 @@
   },
   "25089084": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4534 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -861,8 +861,8 @@
   },
   "25121137": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "720 PEDEN ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -870,8 +870,8 @@
         "type": "DITCH COVER",
         "permit_type": "Electrical Pmt",
         "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -886,8 +886,8 @@
         "type": "TCI",
         "permit_type": "Electrical Pmt",
         "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -1030,8 +1030,8 @@
   },
   "25089118": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4518 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1094,9 +1094,9 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-12-07",
+        "date": "2026-12-21",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -1118,7 +1118,7 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-12-07",
+        "date": "2026-12-21",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -1129,6 +1129,14 @@
         "date": "2026-09-11",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "INSULATION",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -1151,8 +1159,8 @@
   },
   "25075531": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "419 LOVETT BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1368,8 +1376,8 @@
   },
   "26013572": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1417 VASSAR ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -1521,8 +1529,8 @@
         "type": "Driveway AM",
         "permit_type": "Sidewalk,DW,PV",
         "date": "2026-12-15",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -1558,6 +1566,14 @@
         "inspector": ""
       },
       {
+        "type": "DECOR AD FINAL",
+        "permit_type": "DECOR APPLANCE",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "SAWPOLE FINAL",
         "permit_type": "ES-SAWPOLE PT",
         "date": "2026-08-04",
@@ -1585,8 +1601,8 @@
   },
   "25089111": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4520 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2051,8 +2067,8 @@
   },
   "25089148": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4532 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2099,9 +2115,9 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -2123,9 +2139,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -2147,9 +2163,9 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -2180,8 +2196,8 @@
   },
   "25110062": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1414 KIPLING ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -2253,8 +2269,8 @@
   },
   "26017362": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1615 VASSAR ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -2550,16 +2566,16 @@
   },
   "26015554": {
     "status": "None",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1829 BRANARD ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "25116922": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1819 BRANARD ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3184,8 +3200,8 @@
   },
   "25116312": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1822 BRANARD ST B 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -3530,8 +3546,8 @@
   },
   "23068821": {
     "status": "Pending",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1016 RUTHVEN ST B 77019",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -4589,8 +4605,8 @@
   },
   "25114777": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2413 BRUN ST A 77019",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -5367,8 +5383,8 @@
   },
   "26018493": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1514 TAFT ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5467,13 +5483,21 @@
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "*P2*ADD-PL-PMT",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
+        "inspector": ""
       }
     ]
   },
   "26028917": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2026 MORSE ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5537,16 +5561,16 @@
         "type": "Brick Tie",
         "permit_type": "Building Pmt",
         "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
         "type": "LATH",
         "permit_type": "Building Pmt",
         "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -5609,8 +5633,8 @@
   },
   "26024759": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "416 W Saulnier St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5658,8 +5682,8 @@
   },
   "26025196": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "412 W Saulnier St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -5693,6 +5717,14 @@
         "date": "2026-09-29",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "WINDSTORM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-18",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       }
     ]
@@ -7718,8 +7750,8 @@
   },
   "25089108": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4526 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -7863,8 +7895,8 @@
   },
   "25089097": {
     "status": "Partial",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4524 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -8008,8 +8040,8 @@
   },
   "25089091": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4512 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -8121,17 +8153,33 @@
   },
   "25121136": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "718 PEDEN ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "DITCH COVER",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-18",
+        "result": "Failed",
+        "raw": "Correction Necessary",
+        "inspector": ""
+      },
       {
         "type": "ROUGH",
         "permit_type": "Electrical Pmt",
         "date": "2026-09-29",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "TCI",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-18",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -8156,6 +8204,14 @@
         "date": "2026-09-17",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "SHOWER PAN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-17",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -8274,8 +8330,8 @@
   },
   "25065678": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1415 HAROLD ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -8635,8 +8691,8 @@
   },
   "25099835": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1312 VASSAR ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -8884,8 +8940,8 @@
   },
   "25089112": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4522 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -9029,8 +9085,8 @@
   },
   "25086166": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1603 VERMONT ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -9342,8 +9398,8 @@
   },
   "25075843": {
     "status": "Pending",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4317 ROSELAND ST B 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -9623,15 +9679,15 @@
   },
   "26034562": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4404 YUPON ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
@@ -9642,21 +9698,37 @@
         "date": "2026-12-16",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Ele Grnd Insp",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "1031-FDN PM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       }
     ]
   },
   "26034563": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4400 YUPON ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
       {
         "type": "SEWER",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-12-16",
+        "date": "2026-12-21",
         "result": "Failed",
         "raw": "Correction Necessary",
         "inspector": ""
@@ -9667,6 +9739,22 @@
         "date": "2026-12-16",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "Ele Grnd Insp",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "1031-FDN PM",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -9689,8 +9777,8 @@
   },
   "26015338": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1811 SUL ROSS ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -9761,9 +9849,9 @@
       {
         "type": "COVER",
         "permit_type": "HVAC Permit",
-        "date": "2026-12-16",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-18",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       }
     ]
@@ -10532,8 +10620,8 @@
   },
   "25116556": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1820 BRANARD ST 77098",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -11873,8 +11961,8 @@
   },
   "25114778": {
     "status": "Pending",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2413 BRUN ST B 77019",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -12427,8 +12515,8 @@
   },
   "26025531": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2415 ELMEN ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -12765,8 +12853,8 @@
   },
   "26021909": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "608 W Saulnier St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -12846,8 +12934,8 @@
   },
   "26033965": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1715 Harold St, Houston, TX 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -14633,8 +14721,8 @@
   },
   "25119218": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1125 JACKSON BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -14826,8 +14914,8 @@
   },
   "25089109": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4528 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -14971,8 +15059,8 @@
   },
   "26003095": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1830 FAIRVIEW ST S 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -14988,8 +15076,8 @@
   },
   "25089092": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4514 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -15614,8 +15702,8 @@
   },
   "25082179": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1634 CASTLE CT 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -15911,8 +15999,8 @@
   },
   "25112747": {
     "status": "Passed",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1223 W DREW ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -16272,8 +16360,8 @@
   },
   "25098277": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1408 INDIANA ST A 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -16369,8 +16457,8 @@
   },
   "25075844": {
     "status": "Passed",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4317 ROSELAND ST A 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -16682,8 +16770,8 @@
   },
   "25120079": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1246 PEDEN ST A 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -16811,6 +16899,14 @@
         "type": "COVER",
         "permit_type": "HVAC Permit",
         "date": "2026-07-23",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "GRILLE SEAL",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-16",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -16964,8 +17060,8 @@
   },
   "26005250": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1916 HAWTHORNE ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -17229,8 +17325,8 @@
   },
   "26015052": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1744 HAROLD ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -17382,6 +17478,14 @@
         "type": "COVER",
         "permit_type": "HVAC Permit",
         "date": "2026-06-22",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "GRILLE SEAL",
+        "permit_type": "HVAC Permit",
+        "date": "2026-12-21",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -18000,8 +18104,8 @@
   },
   "25112651": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1802 PORTSMOUTH ST D 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -18145,8 +18249,8 @@
   },
   "26043369": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1744 NORFOLK ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -18170,6 +18274,14 @@
         "type": "GROUND IN",
         "permit_type": "Plumbing Pmt",
         "date": "2026-07-06",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-15",
         "result": "Passed",
         "raw": "Approved",
         "inspector": ""
@@ -18228,6 +18340,14 @@
         "date": "2026-07-07",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "P1 FINAL",
+        "permit_type": "*P1*ADD-PL-PMT",
+        "date": "2026-12-16",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       }
     ]
@@ -19013,8 +19133,8 @@
   },
   "25092208": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2412 ELMEN ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19695,8 +19815,8 @@
   },
   "26028918": {
     "status": "Partial",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2028 MORSE ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19757,6 +19877,22 @@
         "inspector": ""
       },
       {
+        "type": "Brick Tie",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-18",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "LATH",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-18",
+        "result": "Passed",
+        "raw": "Approved",
+        "inspector": ""
+      },
+      {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
         "date": "2026-12-09",
@@ -19783,7 +19919,7 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-12-03",
+        "date": "2026-12-15",
         "result": "Passed",
         "raw": "Partial Approval",
         "inspector": ""
@@ -19808,8 +19944,8 @@
   },
   "25098278": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1408 Indiana St B, Houston, TX 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -19865,8 +20001,8 @@
   },
   "26021910": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "606 W Saulnier St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -21652,8 +21788,8 @@
   },
   "25024204": {
     "status": "Pending",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1642 BONNIE BRAE ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -21909,8 +22045,8 @@
   },
   "26013758": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1323 SOUTH BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -21982,8 +22118,8 @@
   },
   "25054883": {
     "status": "Passed",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1511 KIPLING ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -22287,8 +22423,8 @@
   },
   "26003096": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1828 FAIRVIEW ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -22480,8 +22616,8 @@
   },
   "25089117": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4516 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -22593,8 +22729,8 @@
   },
   "26011549": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1304 WELCH ST 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -22730,8 +22866,8 @@
   },
   "25082180": {
     "status": "Pending",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1636 CASTLE CT 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -23019,8 +23155,8 @@
   },
   "25080759": {
     "status": "Partial",
-    "updated": "2026-11-30",
-    "scraped_at": "2026-11-30",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1501 BONNIE BRAE ST 77006",
     "final_project_inspection_outstanding": false,
     "inspections": [
@@ -23693,8 +23829,8 @@
   },
   "25089147": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4530 YOAKUM BLVD 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -23749,9 +23885,9 @@
       {
         "type": "1035-Frame",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -23773,9 +23909,9 @@
       {
         "type": "Fire Wall",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -23797,9 +23933,9 @@
       {
         "type": "INSULATION",
         "permit_type": "Building Pmt",
-        "date": "2026-12-18",
-        "result": "Pending",
-        "raw": "Inspection Requested",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -23830,8 +23966,8 @@
   },
   "25120080": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1246 PEDEN ST B 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -24080,16 +24216,16 @@
   },
   "26015553": {
     "status": "None",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1831 BRANARD ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "25087507": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1959 RICHMOND AVE 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -24707,8 +24843,8 @@
   },
   "25112652": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1802 PORTSMOUTH ST C 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -24828,8 +24964,8 @@
   },
   "26042400": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1720 KIPLING ST 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -25712,8 +25848,8 @@
   },
   "25092209": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2414 ELMEN ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -26058,8 +26194,8 @@
   },
   "26030766": {
     "status": "Partial",
-    "updated": "2026-12-11",
-    "scraped_at": "2026-12-11",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1510 STANFORD ST 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -26077,6 +26213,14 @@
         "date": "2026-09-10",
         "result": "Passed",
         "raw": "Approved",
+        "inspector": ""
+      },
+      {
+        "type": "ROUGH IN",
+        "permit_type": "Plumbing Pmt",
+        "date": "2026-12-17",
+        "result": "Failed",
+        "raw": "Correction Necessary",
         "inspector": ""
       },
       {
@@ -26123,8 +26267,8 @@
   },
   "26024758": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "418 W Saulnier St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28142,8 +28286,8 @@
   },
   "26062203": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1638 Castle Ct, Houston, TX 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28182,9 +28326,9 @@
       {
         "type": "WATER SERVICE",
         "permit_type": "Plumbing Pmt",
-        "date": "2026-09-10",
+        "date": "2026-12-21",
         "result": "Passed",
-        "raw": "Partial Approval",
+        "raw": "Approved",
         "inspector": ""
       },
       {
@@ -28239,8 +28383,8 @@
   },
   "26070372": {
     "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1929 Lexington St, Houston, TX 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28263,9 +28407,9 @@
     ]
   },
   "26079442": {
-    "status": "Passed",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "status": "Pending",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2036 Brentwood Dr, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28302,6 +28446,14 @@
         "inspector": ""
       },
       {
+        "type": "Nail Pattern",
+        "permit_type": "Building Pmt",
+        "date": "2026-12-22",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
+      {
         "type": "1031-FDN PM",
         "permit_type": "Building Pmt",
         "date": "2026-11-06",
@@ -28329,16 +28481,16 @@
   },
   "26071845": {
     "status": "None",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "3703 Graustark St, Houston, TX 77006",
     "final_project_inspection_outstanding": true,
     "inspections": []
   },
   "26055337": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2209 Hazard St, Houston, TX 77019",
     "final_project_inspection_outstanding": true,
     "inspections": [
@@ -28377,9 +28529,9 @@
       {
         "type": "WINDSTORM",
         "permit_type": "Building Pmt",
-        "date": "2026-12-16",
-        "result": "Failed",
-        "raw": "Correction Necessary",
+        "date": "2026-12-21",
+        "result": "Passed",
+        "raw": "Partial Approval",
         "inspector": ""
       },
       {
@@ -28426,11 +28578,19 @@
   },
   "26077487": {
     "status": "Partial",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "4414 Mount Vernon St, Houston, TX 77006",
     "final_project_inspection_outstanding": true,
     "inspections": [
+      {
+        "type": "DITCH COVER",
+        "permit_type": "Electrical Pmt",
+        "date": "2026-12-22",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      },
       {
         "type": "GROUND IN",
         "permit_type": "Plumbing Pmt",
@@ -28474,17 +28634,26 @@
     ]
   },
   "26088614": {
-    "status": "None",
-    "updated": "2026-12-15",
-    "scraped_at": "2026-12-15",
+    "status": "Pending",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "1604 Milford St, Houston, TX 77006",
     "final_project_inspection_outstanding": true,
-    "inspections": []
+    "inspections": [
+      {
+        "type": "SAWPOLE FINAL",
+        "permit_type": "ES-SAWPOLE PT",
+        "date": "2026-12-22",
+        "result": "Pending",
+        "raw": "Inspection Requested",
+        "inspector": ""
+      }
+    ]
   },
   "26070707": {
     "status": "Partial",
-    "updated": "2026-12-17",
-    "scraped_at": "2026-12-17",
+    "updated": "2026-12-21",
+    "scraped_at": "2026-12-21",
     "address": "2003 Lexington St, Houston, TX 77098",
     "final_project_inspection_outstanding": true,
     "inspections": [
