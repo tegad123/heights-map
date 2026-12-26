@@ -45,6 +45,7 @@ MARKETS = {
     'westu':        {'html': 'westu.html',        'csv': 'westu_off_market.csv',        'sub': 'westu'},
     'riveroaks':    {'html': 'riveroaks.html',    'csv': 'riveroaks_off_market.csv',    'sub': 'riveroaks'},
     'gardenoaksoakforest': {'html': 'gardenoaksoakforest.html', 'csv': 'gardenoaksoakforest_off_market.csv', 'sub': 'gardenoaksoakforest'},
+    'ricemilitary': {'html': 'ricemilitary.html', 'csv': 'ricemilitary_off_market.csv', 'sub': 'ricemilitary'},
 }
 
 # Resolved per-run by set_market(); heights defaults keep every pre-existing

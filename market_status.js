@@ -6,7 +6,7 @@ const MARKET_PAGE=document.currentScript.dataset.market;
 // Heights is the panel template. River Oaks uses the same taxonomy: Finished
 // is complete construction or an unphased home with real market evidence,
 // Sold comps is the dated legend, and sold homes are not drawn twice.
-const PANEL_RESTRUCTURED=MARKET_PAGE==='heights'||MARKET_PAGE==='riveroaks';
+const PANEL_RESTRUCTURED=MARKET_PAGE==='heights'||MARKET_PAGE==='riveroaks'||MARKET_PAGE==='ricemilitary';
 function marketMembers(r){return r._twin?[r,r._twin]:[r];}
 function marketEvidence(member){
   const evidence=MARKET_VIEW.byMember.get(member.id);

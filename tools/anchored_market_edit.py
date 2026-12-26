@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MARKETS = ['index.html','montrose.html','riveroaks.html','springbranch.html',
+MARKETS = ['index.html','montrose.html','riveroaks.html','ricemilitary.html','springbranch.html',
            'springvalley.html','timbergrove.html','westu.html','gardenoaksoakforest.html']
 
 

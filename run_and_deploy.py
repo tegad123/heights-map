@@ -60,6 +60,9 @@ MARKETS = [
     {"name": "gardenoaksoakforest",
      "permits": os.path.join(HERE, "gardenoaksoakforest_permits.json"),
      "out":     os.path.join(HERE, "inspections_gardenoaksoakforest.json")},
+    {"name": "ricemilitary",
+     "permits": os.path.join(HERE, "ricemilitary_permits.json"),
+     "out":     os.path.join(HERE, "inspections_ricemilitary.json")},
 ]
 
 

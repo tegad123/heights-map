@@ -114,7 +114,9 @@ class HcadQueryTest(unittest.TestCase):
                  io.BytesIO(json.dumps({'features': [{'id': 2}]}).encode())]
         with patch.object(permit_pull.urllib.request, 'urlopen', side_effect=pages) as query:
             self.assertEqual(permit_pull._hcad_query("address LIKE '100 %'"), [{'id': 1}, {'id': 2}])
-        self.assertIn('resultOffset=1', query.call_args_list[1].args[0])
+        requested = query.call_args_list[1].args[0]
+        url = requested.full_url if hasattr(requested, 'full_url') else requested
+        self.assertIn('resultOffset=1', url)
 
     def test_service_error_is_not_a_no_match(self):
         page = io.BytesIO(json.dumps({'error': {'code': 500, 'message': 'query failed'}}).encode())

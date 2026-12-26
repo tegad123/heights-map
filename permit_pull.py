@@ -336,7 +336,10 @@ def _hcad_query(where):
                                      'outFields': 'address,legal_lines,HCAD_NUM',
                                      'returnGeometry': 'true', 'outSR': '4326',
                                      'resultOffset': offset, 'resultRecordCount': 1000})
-        with urllib.request.urlopen(HCAD_URL + '/query?' + qs, timeout=30, context=_HCAD_CTX) as response:
+        req = urllib.request.Request(
+            HCAD_URL + '/query?' + qs,
+            headers={'User-Agent': 'HeightsMap-permit-ingest/1.0'})
+        with urllib.request.urlopen(req, timeout=30, context=_HCAD_CTX) as response:
             payload = json.load(response)
         if 'error' in payload or 'features' not in payload:
             raise RuntimeError(f'HCAD query failed: {payload}')
@@ -585,8 +588,11 @@ def ingest(csv_paths, html_path, min_proj_year, apply_changes):
     prefix = html[:close]
     body = prefix.rstrip()
     ws = prefix[len(body):]          # preserve any whitespace before ']'
-    assert body.endswith('}'), 'DATA does not end with an object'
-    new_html = body + ',\n' + styled + ws + html[close:]
+    if body.endswith('['):
+        new_html = body + '\n' + styled + ws + html[close:]
+    else:
+        assert body.endswith('}'), 'DATA does not end with an object'
+        new_html = body + ',\n' + styled + ws + html[close:]
     _, _, arr = extract_data(new_html)
     assert len(arr) == len(data) + len(rows), f'{len(arr)} != {len(data)}+{len(rows)}'
     new_ids = {r['id'] for r in rows}

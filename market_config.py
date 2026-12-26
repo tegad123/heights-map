@@ -65,6 +65,15 @@ MARKETS = {
         'east_lng': None,
         'enabled': True,
     },
+    'ricemilitary': {
+        'html': 'ricemilitary.html',
+        'permits_json': 'ricemilitary_permits.json',
+        'zips': ['77007'],
+        'boundary': 'ricemilitary_boundary.geojson',
+        'coord_box': (29.751, 29.788, -95.440, -95.378),
+        'east_lng': None,
+        'enabled': True,
+    },
     'springbranch': {
         'html': 'springbranch.html',
         'permits_json': 'springbranch_permits.json',
@@ -106,12 +115,12 @@ MARKETS = {
 
 # ingest order: heights first (established), then worst-staleness order.
 # springvalley is omitted until a permits file exists.
-INGEST_ORDER = ['heights', 'montrose', 'westu', 'riveroaks', 'springbranch',
-                'timbergrove', 'gardenoaksoakforest']
+INGEST_ORDER = ['heights', 'montrose', 'westu', 'riveroaks', 'ricemilitary',
+                'springbranch', 'timbergrove', 'gardenoaksoakforest']
 
 # Weekly HAR pass. Heights keeps sold_ingest.py / active_ingest.py so a
 # multi-zip export cannot replace the Heights snapshot.
-HAR_MARKETS = ['montrose', 'westu', 'riveroaks', 'springbranch', 'springvalley',
-               'timbergrove', 'gardenoaksoakforest']
+HAR_MARKETS = ['montrose', 'westu', 'riveroaks', 'ricemilitary', 'springbranch',
+               'springvalley', 'timbergrove', 'gardenoaksoakforest']
 
 ALL_ZIPS = sorted({z for m in MARKETS.values() if m['enabled'] for z in m['zips']})
