@@ -95,6 +95,16 @@ class AssignTest(unittest.TestCase):
         market, reason, _ = self.assign(29.760434, -95.410581, '11 Tiel Way')
         self.assertEqual((market, reason), ('riveroaks', None))
 
+    def test_rice_military_asbury_is_inside_the_new_polygon(self):
+        market, reason, _ = self.assign(29.7652412, -95.4186525, '303 Asbury Street')
+        self.assertEqual((market, reason), ('ricemilitary', None))
+
+    def test_rice_military_does_not_take_heights_or_river_oaks_points(self):
+        heights, reason, _ = self.assign(29.784142, -95.399882, '742 Allston Street')
+        self.assertEqual((heights, reason), ('heights', 'HEIGHTS_SEPARATE_PIPELINE'))
+        river, reason, _ = self.assign(29.7508542, -95.412956, '2217 Pelham Drive')
+        self.assertEqual((river, reason), ('riveroaks', None))
+
 
 class FilterTest(unittest.TestCase):
     def test_lot_and_year_rules(self):
@@ -265,6 +275,7 @@ class UnderContractPageTest(unittest.TestCase):
             'springvalley.html': 'springvalley',
             'timbergrove.html': 'timbergrove',
             'gardenoaksoakforest.html': 'gardenoaksoakforest',
+            'ricemilitary.html': 'ricemilitary',
         }
         for name, market in pages.items():
             text = (root / name).read_text()

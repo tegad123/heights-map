@@ -118,7 +118,7 @@ the repo, pin data included, is readable on GitHub.
 
 ## Live markets
 
-Heights, Montrose, River Oaks, Spring Branch, Spring Valley Village,
+Heights, Montrose, River Oaks, Rice Military, Spring Branch, Spring Valley Village,
 Timbergrove/Lazybrook, West University, Garden Oaks + Oak Forest
 (one merged market: gardenoaksoakforest — the two were separate until
 2026-08-02; their retired html/permits/inspections/csv files must not

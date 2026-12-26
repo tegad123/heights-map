@@ -15,7 +15,7 @@ sys.path.insert(0,str(ROOT))
 from market_address import address_key
 from market_linkage import Matcher,resolve
 from deed_ingest import span
-PAGES=['index','montrose','riveroaks','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
+PAGES=['index','montrose','riveroaks','ricemilitary','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
 
 
 def unit_checks():

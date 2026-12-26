@@ -1,0 +1,75 @@
+{
+ "market": "ricemilitary",
+ "pulls": [
+  {
+   "pulled_date": "2026-12-26",
+   "window_start": "2026-10-15",
+   "window_end": "2026-10-19",
+   "source_file": "ricemilitary_deeds.csv",
+   "source": "DealMachine export",
+   "property_count": 4,
+   "properties": [
+    {
+     "id": "hcad_0300540110031",
+     "a": "1202 Birdsall St, Houston, TX 77007",
+     "llc": "Kanga Park Inc",
+     "v": "$680,000",
+     "lot": "5750",
+     "lat": 29.7715685,
+     "lng": -95.4198517,
+     "f": null,
+     "u": null,
+     "c": null,
+     "sale_date": "2026-10-15",
+     "apn": "0300540110031",
+     "year_built": 1930
+    },
+    {
+     "id": "hcad_0300540110033",
+     "a": "1204 Birdsall St, Houston, TX 77007",
+     "llc": "Kanga Park Inc",
+     "v": "$630,000",
+     "lot": "5750",
+     "lat": 29.7717355,
+     "lng": -95.4198631,
+     "f": null,
+     "u": null,
+     "c": null,
+     "sale_date": "2026-10-15",
+     "apn": "0300540110033",
+     "year_built": 1975
+    },
+    {
+     "id": "hcad_0330630000003",
+     "a": "504 Jackson Hill St, Houston, TX 77007",
+     "llc": "Riverway Builders Llc",
+     "v": "$488,951",
+     "lot": "5225",
+     "lat": 29.7658721,
+     "lng": -95.4015488,
+     "f": null,
+     "u": null,
+     "c": null,
+     "sale_date": "2026-10-19",
+     "apn": "0330630000003",
+     "year_built": 1950
+    },
+    {
+     "id": "hcad_0330630000004",
+     "a": "502 Jackson Hill St, Houston, TX 77007",
+     "llc": "Riverway Builders Llc",
+     "v": "$480,949",
+     "lot": "5076",
+     "lat": 29.7657202,
+     "lng": -95.4015427,
+     "f": null,
+     "u": null,
+     "c": null,
+     "sale_date": "2026-10-19",
+     "apn": "0330630000004",
+     "year_built": 1950
+    }
+   ]
+  }
+ ]
+}

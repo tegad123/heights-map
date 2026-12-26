@@ -29,6 +29,7 @@ FILES=(
     inspections_timbergrove.json
     inspections_westu.json
     inspections_gardenoaksoakforest.json
+    inspections_ricemilitary.json
 )
 
 changed=()

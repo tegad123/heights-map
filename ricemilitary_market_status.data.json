@@ -1,0 +1,1049 @@
+{
+  "as_of": "2026-12-26",
+  "price_basis": "List Price is the asking price on the export date; Original List Price is retained separately. Pending listings are tagged pending and are not Off Market.",
+  "properties": {
+    "pmt_508-parker-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "14809458",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 684900.0,
+        "dom": 44.0,
+        "close_date": "2026-02-13",
+        "close_price": 684900.0,
+        "as_of": "2026-12-26",
+        "address": "508 Parker Street"
+      }
+    },
+    "pmt_510-parker-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "64820497",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 724900.0,
+        "dom": 27.0,
+        "close_date": "2026-03-23",
+        "close_price": 714900.0,
+        "as_of": "2026-12-26",
+        "address": "510 Parker Street"
+      }
+    },
+    "pmt_6009-tyne-st-a-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "83811963",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 710000.0,
+        "dom": 59.0,
+        "close_date": "2026-02-02",
+        "close_price": 703000.0,
+        "as_of": "2026-12-26",
+        "address": "6009 Tyne St A"
+      }
+    },
+    "pmt_323-malone-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "55356200",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 999900.0,
+        "dom": 40.0,
+        "close_date": "2026-07-10",
+        "close_price": 925000.0,
+        "as_of": "2026-12-26",
+        "address": "323 MALONE Street"
+      }
+    },
+    "pmt_5709-feagan-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "62247993",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 999900.0,
+        "dom": 60.0,
+        "close_date": "2026-07-16",
+        "close_price": 940000.0,
+        "as_of": "2026-12-26",
+        "address": "5709 FEAGAN Street"
+      }
+    },
+    "pmt_5668-nolda-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "93668052",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 499900.0,
+        "original_list_price": 499900.0,
+        "dom": 45.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5668 Nolda Street"
+      }
+    },
+    "pmt_5204-gibson-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "25422738",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 1488000.0,
+        "original_list_price": 1488000.0,
+        "dom": 50.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5204 Gibson Street"
+      }
+    },
+    "pmt_1407-malone-st-b-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "24461001",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 689000.0,
+        "dom": 19.0,
+        "close_date": "2026-03-06",
+        "close_price": 686000.0,
+        "as_of": "2026-12-26",
+        "address": "1407 Malone Street B"
+      }
+    },
+    "pmt_5672-nolda-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "59183506",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 499900.0,
+        "dom": 70.0,
+        "close_date": "2026-12-11",
+        "close_price": 499900.0,
+        "as_of": "2026-12-26",
+        "address": "5672 Nolda Street"
+      }
+    },
+    "pmt_5676-nolda-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "75452833",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 499900.0,
+        "original_list_price": 499900.0,
+        "dom": 129.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5676 Nolda Street"
+      }
+    },
+    "pmt_6010-maxie-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "78934667",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Single Lot",
+        "current_list_price": null,
+        "original_list_price": 1149900.0,
+        "dom": 97.0,
+        "close_date": "2026-10-07",
+        "close_price": 1128743.0,
+        "as_of": "2026-12-26",
+        "address": "6010 MAXIE Street"
+      }
+    },
+    "pmt_6008-maxie-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "94712476",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Single Lot",
+        "current_list_price": null,
+        "original_list_price": 1199900.0,
+        "dom": 1.0,
+        "close_date": "2026-10-07",
+        "close_price": 1221407.0,
+        "as_of": "2026-12-26",
+        "address": "6008 MAXIE Street"
+      }
+    },
+    "pmt_5409-nolda-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "81398694",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 649900.0,
+        "dom": 95.0,
+        "close_date": "2026-07-17",
+        "close_price": 678066.0,
+        "as_of": "2026-12-26",
+        "address": "5409 Nolda Street"
+      }
+    },
+    "pmt_6009-maxie-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "58431131",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719900.0,
+        "dom": 31.0,
+        "close_date": "2026-08-17",
+        "close_price": 719900.0,
+        "as_of": "2026-12-26",
+        "address": "6009 Maxie Street"
+      }
+    },
+    "pmt_5016-schuler-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "69972238",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 649900.0,
+        "original_list_price": 649900.0,
+        "dom": 28.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5016 Schuler Street"
+      }
+    },
+    "pmt_5018-schuler-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "4830309",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 649900.0,
+        "original_list_price": 649900.0,
+        "dom": 4.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5018 Schuler Street"
+      }
+    },
+    "pmt_1407-malone-st-a-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "98460423",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 689000.0,
+        "dom": 13.0,
+        "close_date": "2026-02-24",
+        "close_price": 682000.0,
+        "as_of": "2026-12-26",
+        "address": "1407 Malone Street A"
+      }
+    },
+    "pmt_6011-maxie-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "61738326",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719900.0,
+        "dom": 20.0,
+        "close_date": "2026-08-20",
+        "close_price": 719900.0,
+        "as_of": "2026-12-26",
+        "address": "6011 Maxie Street"
+      }
+    },
+    "pmt_306-fowler-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "16429129",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 699000.0,
+        "original_list_price": 699000.0,
+        "dom": 19.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "306 Fowler Street"
+      }
+    },
+    "pmt_308-fowler-st-77007": {
+      "status": "sold",
+      "current": {
+        "mls": "46905128",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719000.0,
+        "dom": 37.0,
+        "close_date": "2026-10-07",
+        "close_price": 719000.0,
+        "as_of": "2026-12-26",
+        "address": "308 Fowler Street"
+      }
+    },
+    "pmt_310-fowler-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "13991829",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 725000.0,
+        "original_list_price": 725000.0,
+        "dom": 19.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "310 Fowler Street"
+      }
+    },
+    "pmt_5405-nolda-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "37975931",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 624900.0,
+        "original_list_price": 649900.0,
+        "dom": 77.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5405 Nolda Street"
+      }
+    },
+    "pmt_5407-nolda-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "17560747",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 624900.0,
+        "original_list_price": 624900.0,
+        "dom": 45.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5407 Nolda Street"
+      }
+    },
+    "pmt_207-malone-st-77007": {
+      "status": "active",
+      "current": {
+        "mls": "31984585",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 714900.0,
+        "original_list_price": 714900.0,
+        "dom": 77.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "207 Malone Street"
+      }
+    }
+  },
+  "tracked": [
+    {
+      "member": "pmt_508-parker-st-77007",
+      "pin": "pmt_508-parker-st-77007",
+      "address": "508 Parker St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "14809458",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 684900.0,
+        "dom": 44.0,
+        "close_date": "2026-02-13",
+        "close_price": 684900.0,
+        "as_of": "2026-12-26",
+        "address": "508 Parker Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s14809458",
+          "cd": "2026-02-13",
+          "cp": 684900.0,
+          "a": "508 Parker Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_510-parker-st-77007",
+      "pin": "pmt_510-parker-st-77007",
+      "address": "510 Parker St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "64820497",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 724900.0,
+        "dom": 27.0,
+        "close_date": "2026-03-23",
+        "close_price": 714900.0,
+        "as_of": "2026-12-26",
+        "address": "510 Parker Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s64820497",
+          "cd": "2026-03-23",
+          "cp": 714900.0,
+          "a": "510 Parker Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_6009-tyne-st-a-77007",
+      "pin": "pmt_6009-tyne-st-a-77007",
+      "address": "6009 Tyne St A, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "83811963",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 710000.0,
+        "dom": 59.0,
+        "close_date": "2026-02-02",
+        "close_price": 703000.0,
+        "as_of": "2026-12-26",
+        "address": "6009 Tyne St A"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s83811963",
+          "cd": "2026-02-02",
+          "cp": 703000.0,
+          "a": "6009 Tyne St A"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_323-malone-st-77007",
+      "pin": "pmt_323-malone-st-77007",
+      "address": "323 Malone St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "55356200",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 999900.0,
+        "dom": 40.0,
+        "close_date": "2026-07-10",
+        "close_price": 925000.0,
+        "as_of": "2026-12-26",
+        "address": "323 MALONE Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s55356200",
+          "cd": "2026-07-10",
+          "cp": 925000.0,
+          "a": "323 MALONE Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5709-feagan-st-77007",
+      "pin": "pmt_5709-feagan-st-77007",
+      "address": "5709 Feagan St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "62247993",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 999900.0,
+        "dom": 60.0,
+        "close_date": "2026-07-16",
+        "close_price": 940000.0,
+        "as_of": "2026-12-26",
+        "address": "5709 FEAGAN Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s62247993",
+          "cd": "2026-07-16",
+          "cp": 940000.0,
+          "a": "5709 FEAGAN Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5668-nolda-st-77007",
+      "pin": "pmt_5668-nolda-st-77007",
+      "address": "5668 Nolda St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "93668052",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 499900.0,
+        "original_list_price": 499900.0,
+        "dom": 45.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5668 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5204-gibson-st-77007",
+      "pin": "pmt_5204-gibson-st-77007",
+      "address": "5204 Gibson St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "25422738",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 1488000.0,
+        "original_list_price": 1488000.0,
+        "dom": 50.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5204 Gibson Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_1407-malone-st-b-77007",
+      "pin": "pmt_1407-malone-st-b-77007",
+      "address": "1407 Malone St B, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "24461001",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 689000.0,
+        "dom": 19.0,
+        "close_date": "2026-03-06",
+        "close_price": 686000.0,
+        "as_of": "2026-12-26",
+        "address": "1407 Malone Street B"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s24461001",
+          "cd": "2026-03-06",
+          "cp": 686000.0,
+          "a": "1407 Malone Street B"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5672-nolda-st-77007",
+      "pin": "pmt_5672-nolda-st-77007",
+      "address": "5672 Nolda St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "59183506",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 499900.0,
+        "dom": 70.0,
+        "close_date": "2026-12-11",
+        "close_price": 499900.0,
+        "as_of": "2026-12-26",
+        "address": "5672 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s59183506",
+          "cd": "2026-12-11",
+          "cp": 499900.0,
+          "a": "5672 Nolda Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5676-nolda-st-77007",
+      "pin": "pmt_5676-nolda-st-77007",
+      "address": "5676 Nolda St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "75452833",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 499900.0,
+        "original_list_price": 499900.0,
+        "dom": 129.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5676 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_6010-maxie-st-77007",
+      "pin": "pmt_6010-maxie-st-77007",
+      "address": "6010 Maxie St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "78934667",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Single Lot",
+        "current_list_price": null,
+        "original_list_price": 1149900.0,
+        "dom": 97.0,
+        "close_date": "2026-10-07",
+        "close_price": 1128743.0,
+        "as_of": "2026-12-26",
+        "address": "6010 MAXIE Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s78934667",
+          "cd": "2026-10-07",
+          "cp": 1128743.0,
+          "a": "6010 MAXIE Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_6008-maxie-st-77007",
+      "pin": "pmt_6008-maxie-st-77007",
+      "address": "6008 Maxie St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "94712476",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Single Lot",
+        "current_list_price": null,
+        "original_list_price": 1199900.0,
+        "dom": 1.0,
+        "close_date": "2026-10-07",
+        "close_price": 1221407.0,
+        "as_of": "2026-12-26",
+        "address": "6008 MAXIE Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s94712476",
+          "cd": "2026-10-07",
+          "cp": 1221407.0,
+          "a": "6008 MAXIE Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5409-nolda-st-77007",
+      "pin": "pmt_5409-nolda-st-77007",
+      "address": "5409 Nolda St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "81398694",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 649900.0,
+        "dom": 95.0,
+        "close_date": "2026-07-17",
+        "close_price": 678066.0,
+        "as_of": "2026-12-26",
+        "address": "5409 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s81398694",
+          "cd": "2026-07-17",
+          "cp": 678066.0,
+          "a": "5409 Nolda Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_6009-maxie-st-77007",
+      "pin": "pmt_6009-maxie-st-77007",
+      "address": "6009 Maxie St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "58431131",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719900.0,
+        "dom": 31.0,
+        "close_date": "2026-08-17",
+        "close_price": 719900.0,
+        "as_of": "2026-12-26",
+        "address": "6009 Maxie Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s58431131",
+          "cd": "2026-08-17",
+          "cp": 719900.0,
+          "a": "6009 Maxie Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5016-schuler-st-77007",
+      "pin": "pmt_5016-schuler-st-77007",
+      "address": "5016 Schuler St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "69972238",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 649900.0,
+        "original_list_price": 649900.0,
+        "dom": 28.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5016 Schuler Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5018-schuler-st-77007",
+      "pin": "pmt_5018-schuler-st-77007",
+      "address": "5018 Schuler St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "4830309",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 649900.0,
+        "original_list_price": 649900.0,
+        "dom": 4.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5018 Schuler Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_1407-malone-st-a-77007",
+      "pin": "pmt_1407-malone-st-a-77007",
+      "address": "1407 Malone St A, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "98460423",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 689000.0,
+        "dom": 13.0,
+        "close_date": "2026-02-24",
+        "close_price": 682000.0,
+        "as_of": "2026-12-26",
+        "address": "1407 Malone Street A"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s98460423",
+          "cd": "2026-02-24",
+          "cp": 682000.0,
+          "a": "1407 Malone Street A"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_6011-maxie-st-77007",
+      "pin": "pmt_6011-maxie-st-77007",
+      "address": "6011 Maxie St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "61738326",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719900.0,
+        "dom": 20.0,
+        "close_date": "2026-08-20",
+        "close_price": 719900.0,
+        "as_of": "2026-12-26",
+        "address": "6011 Maxie Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s61738326",
+          "cd": "2026-08-20",
+          "cp": 719900.0,
+          "a": "6011 Maxie Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_306-fowler-st-77007",
+      "pin": "pmt_306-fowler-st-77007",
+      "address": "306 Fowler St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "16429129",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 699000.0,
+        "original_list_price": 699000.0,
+        "dom": 19.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "306 Fowler Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_308-fowler-st-77007",
+      "pin": "pmt_308-fowler-st-77007",
+      "address": "308 Fowler St, Houston, TX 77007",
+      "status": "sold",
+      "current": {
+        "mls": "46905128",
+        "status": "sold",
+        "har_status": "Sold",
+        "product": "Split Lot",
+        "current_list_price": null,
+        "original_list_price": 719000.0,
+        "dom": 37.0,
+        "close_date": "2026-10-07",
+        "close_price": 719000.0,
+        "as_of": "2026-12-26",
+        "address": "308 Fowler Street"
+      },
+      "history": [],
+      "historical_sales": [
+        {
+          "id": "s46905128",
+          "cd": "2026-10-07",
+          "cp": 719000.0,
+          "a": "308 Fowler Street"
+        }
+      ],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_310-fowler-st-77007",
+      "pin": "pmt_310-fowler-st-77007",
+      "address": "310 Fowler St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "13991829",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 725000.0,
+        "original_list_price": 725000.0,
+        "dom": 19.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "310 Fowler Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5405-nolda-st-77007",
+      "pin": "pmt_5405-nolda-st-77007",
+      "address": "5405 Nolda St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "37975931",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 624900.0,
+        "original_list_price": 649900.0,
+        "dom": 77.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5405 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_5407-nolda-st-77007",
+      "pin": "pmt_5407-nolda-st-77007",
+      "address": "5407 Nolda St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "17560747",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 624900.0,
+        "original_list_price": 624900.0,
+        "dom": 45.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "5407 Nolda Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    },
+    {
+      "member": "pmt_207-malone-st-77007",
+      "pin": "pmt_207-malone-st-77007",
+      "address": "207 Malone St, Houston, TX 77007",
+      "status": "active",
+      "current": {
+        "mls": "31984585",
+        "status": "active",
+        "har_status": "Active",
+        "product": "Split Lot",
+        "current_list_price": 714900.0,
+        "original_list_price": 714900.0,
+        "dom": 77.0,
+        "close_date": null,
+        "close_price": null,
+        "as_of": "2026-12-26",
+        "address": "207 Malone Street"
+      },
+      "history": [],
+      "historical_sales": [],
+      "archive_current": null,
+      "ordering_issue": null
+    }
+  ],
+  "coverage": {
+    "active": 19,
+    "pending": 0,
+    "sold": 28,
+    "terminated": 0,
+    "linked": 24
+  }
+}

@@ -2,7 +2,7 @@
 import argparse,functools,http.server,json,pathlib,subprocess,threading
 from playwright.sync_api import sync_playwright
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-PAGES=['index','montrose','riveroaks','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
+PAGES=['index','montrose','riveroaks','ricemilitary','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
 
 def run(args):
     server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(ROOT)))

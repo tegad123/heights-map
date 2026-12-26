@@ -7,8 +7,8 @@ from pathlib import Path
 import run_and_deploy
 import scrape_inspections as scraper
 
-PAGES = ['index.html', 'montrose.html', 'riveroaks.html', 'springbranch.html',
-         'springvalley.html', 'timbergrove.html', 'westu.html',
+PAGES = ['index.html', 'montrose.html', 'riveroaks.html', 'ricemilitary.html',
+         'springbranch.html', 'springvalley.html', 'timbergrove.html', 'westu.html',
          'gardenoaksoakforest.html']
 
 

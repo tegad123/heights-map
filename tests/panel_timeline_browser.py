@@ -9,7 +9,7 @@ import subprocess
 import threading
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
-PAGES=['index','montrose','riveroaks','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
+PAGES=['index','montrose','riveroaks','ricemilitary','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest']
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 

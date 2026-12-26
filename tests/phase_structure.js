@@ -1,6 +1,6 @@
 /* Execute the actual inline classifier from every market, against feeds and mutations. */
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
-const markets=['index','montrose','riveroaks','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest'];
+const markets=['index','montrose','riveroaks','ricemilitary','springbranch','springvalley','timbergrove','westu','gardenoaksoakforest'];
 const expected={'26022264':'framing','26009059':'exterior','25118994':'exterior','26012829':'interior','26011885':'interior','25071971':'complete','25059398':'complete','25092767':'complete','22030746':'interior'};
 const row=(type,raw='Partial Approval',permit_type='Building Pmt',date='2026-09-01')=>({type,raw,permit_type,date,result:/Approved|Partial Approval/.test(raw)?'Passed':'Failed'});
 const finalRows=[row('PLUMBING FINAL'),row('AC FINAL'),row('ELECT FINAL'),row('FINAL','Partial Approval','GRADING , FILL'),row('Struct Final')];

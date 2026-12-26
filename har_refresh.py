@@ -414,14 +414,14 @@ def run(active_path, sold_path, as_of, apply=False, markets=None, pending_path=N
             heights_rows.append(dict(address=address, mls=mls, file=filename, lot=row.get('Lot Size'), year=row.get('Year Built')))
             ledger.append(dict(FILE=filename, SHA256=digest, ROW=line, MLS=mls, ADDRESS=address, MARKET='heights', REASON=reason))
             return
+        if market not in per:
+            unassigned['MARKET_NOT_IN_PASS'] += 1
+            ledger.append(dict(FILE=filename, SHA256=digest, ROW=line, MLS=mls, ADDRESS=address, MARKET=market, REASON='MARKET_NOT_IN_PASS'))
+            return
         owners = pinned.get(market_key(address), set())
         if owners and market not in owners:
             per[market]['dropped']['ALREADY_ON_OTHER_MARKET'] += 1
             ledger.append(dict(FILE=filename, SHA256=digest, ROW=line, MLS=mls, ADDRESS=address, MARKET=market, REASON='ALREADY_ON_OTHER_MARKET'))
-            return
-        if market not in per:
-            unassigned['MARKET_NOT_IN_PASS'] += 1
-            ledger.append(dict(FILE=filename, SHA256=digest, ROW=line, MLS=mls, ADDRESS=address, MARKET=market, REASON='MARKET_NOT_IN_PASS'))
             return
         if reason:
             per[market]['dropped'][reason] += 1
